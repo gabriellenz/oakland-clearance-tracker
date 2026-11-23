@@ -3,26 +3,26 @@
     "city": "Oakland",
     "state": "CA",
     "year": 2026,
-    "generatedAt": "2026-11-16T02:33:36-08:00",
-    "lastChecked": "2026-11-16",
+    "generatedAt": "2026-11-23T02:40:53-08:00",
+    "lastChecked": "2026-11-23",
     "scopeNote": "Traffic-collision deaths and fatal police shootings are excluded from the tracked victim total and arrest-rate calculation. A traffic death is included only when authorities classify the killing as murder or nonnegligent manslaughter. Charges are tracked separately and never count as arrests. Arrest reported is a public-source proxy, not an official clearance determination.",
     "q1ReconciliationNote": "Published OPD/news count reports indicate 14 homicides through March 31. A May 18 audit found a Feb. 11 fatal shooting near International Boulevard and 98th Avenue, bringing the coded tracker to 14 victims through March 31.",
     "allegedPerpetratorNote": "Public datasets may include names of alleged perpetrators from cited sources. The website does not display those names in summaries or the front-page table, and names should be read as allegations, not findings of guilt.",
     "updateLogStartDate": "2026-05-18"
   },
   "summary": {
-    "victims": 38,
-    "incidents": 34,
-    "arrestReportedVictims": 15,
+    "victims": 39,
+    "incidents": 35,
+    "arrestReportedVictims": 16,
     "chargeReportedVictims": 15,
     "noPublicArrestVictims": 18,
     "unknownArrestStatusVictims": 5,
-    "publicArrestRateVictimLevel": 39.5,
+    "publicArrestRateVictimLevel": 41.0,
     "namedVictims": 20,
     "raceEthnicityKnownVictims": 0
   },
   "statusCounts": {
-    "yes": 15,
+    "yes": 16,
     "no": 18,
     "unknown": 5
   },
@@ -99,10 +99,10 @@
     },
     {
       "month": "2026-11",
-      "yes": 0,
+      "yes": 1,
       "no": 0,
       "unknown": 1,
-      "total": 1
+      "total": 2
     }
   ],
   "cumulative": [
@@ -295,6 +295,11 @@
       "date": "2026-11-04",
       "victims": 38,
       "arrestReportedVictims": 15
+    },
+    {
+      "date": "2026-11-09",
+      "victims": 39,
+      "arrestReportedVictims": 16
     }
   ],
   "victims": [
@@ -1437,6 +1442,36 @@
       "caseStatus": "under_investigation",
       "clearanceStatus": "unknown",
       "confidence": "high"
+    },
+    {
+      "victimId": "OAK-2026-0036-V01",
+      "incidentId": "OAK-2026-0036",
+      "name": "unknown",
+      "age": "",
+      "gender": "male",
+      "raceEthnicity": "",
+      "incidentDate": "2026-11-09",
+      "incidentTime": "",
+      "location": "10100 block of International Boulevard",
+      "neighborhood": "",
+      "method": "stabbing",
+      "circumstancesSummary": "A man died at the scene after a stabbing during a fight. Police reported four arrests in connection with the incident.",
+      "caseNumber": "",
+      "arrestMade": "yes",
+      "arrestDate": "",
+      "arrestSourceId": "OAK-2026-S0340",
+      "arrestSourceUrl": "https://www.ktvu.com/news/east-oakland-fatal-stabbing-four-suspects-arrested",
+      "arrestSourceTitle": "4 arrests in fatal East Oakland stabbing",
+      "arrestSourcePublisher": "KTVU",
+      "arrestSourceDate": "2026-11-10",
+      "allegedPerpetratorsPublic": "",
+      "allegedPerpetratorLanguage": "Names are public allegations from cited sources and are not findings of guilt.",
+      "chargesFiled": "unknown",
+      "leadCharge": "",
+      "publicChargeSummary": "Public arrest reported",
+      "caseStatus": "under_investigation",
+      "clearanceStatus": "arrest_reported",
+      "confidence": "high"
     }
   ],
   "incidents": [
@@ -1847,6 +1882,18 @@
       "victimCount": "1",
       "caseNumber": "26-046994",
       "confidence": "high"
+    },
+    {
+      "incidentId": "OAK-2026-0036",
+      "date": "2026-11-09",
+      "time": "",
+      "location": "10100 block of International Boulevard",
+      "neighborhood": "",
+      "method": "stabbing",
+      "circumstancesSummary": "A man died at the scene after a stabbing during a fight. Police reported four arrests in connection with the incident.",
+      "victimCount": "1",
+      "caseNumber": "",
+      "confidence": "high"
     }
   ],
   "countReports": [
@@ -2193,6 +2240,40 @@
     }
   ],
   "updateLog": [
+    {
+      "dateFound": "2026-11-23",
+      "type": "homicide_found",
+      "label": "Homicide added to tracker",
+      "victimId": "OAK-2026-0036-V01",
+      "incidentId": "OAK-2026-0036",
+      "incidentDate": "2026-11-09",
+      "victimName": "unknown",
+      "location": "10100 block of International Boulevard",
+      "source": {
+        "sourceId": "OAK-2026-S0339",
+        "title": "Oakland police find man dead after reports of fight",
+        "publisher": "CBS Bay Area",
+        "url": "https://www.cbsnews.com/sanfrancisco/news/oakland-police-find-man-dead-fight-international-boulevard/",
+        "sourceDate": "2026-11-09"
+      }
+    },
+    {
+      "dateFound": "2026-11-23",
+      "type": "arrest_found",
+      "label": "Arrest found",
+      "victimId": "OAK-2026-0036-V01",
+      "incidentId": "OAK-2026-0036",
+      "incidentDate": "2026-11-09",
+      "victimName": "unknown",
+      "location": "10100 block of International Boulevard",
+      "source": {
+        "sourceId": "OAK-2026-S0340",
+        "title": "4 arrests in fatal East Oakland stabbing",
+        "publisher": "KTVU",
+        "url": "https://www.ktvu.com/news/east-oakland-fatal-stabbing-four-suspects-arrested",
+        "sourceDate": "2026-11-10"
+      }
+    },
     {
       "dateFound": "2026-11-09",
       "type": "homicide_found",
