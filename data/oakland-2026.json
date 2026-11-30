@@ -3,8 +3,8 @@
     "city": "Oakland",
     "state": "CA",
     "year": 2026,
-    "generatedAt": "2026-11-23T02:41:38-08:00",
-    "lastChecked": "2026-11-23",
+    "generatedAt": "2026-11-30T02:28:54-08:00",
+    "lastChecked": "2026-11-30",
     "scopeNote": "Traffic-collision deaths and fatal police shootings are excluded from the tracked victim total and arrest-rate calculation. A traffic death is included only when authorities classify the killing as murder or nonnegligent manslaughter. Charges are tracked separately and never count as arrests. Arrest reported is a public-source proxy, not an official clearance determination.",
     "q1ReconciliationNote": "Published OPD/news count reports indicate 14 homicides through March 31. A May 18 audit found a Feb. 11 fatal shooting near International Boulevard and 98th Avenue, bringing the coded tracker to 14 victims through March 31.",
     "allegedPerpetratorNote": "Public datasets may include names of alleged perpetrators from cited sources. The website does not display those names in summaries or the front-page table, and names should be read as allegations, not findings of guilt.",
@@ -1394,9 +1394,9 @@
       "incidentTime": "04:30",
       "location": "600 block of West Grand Avenue",
       "neighborhood": "West Oakland",
-      "method": "shooting",
-      "circumstancesSummary": "A 42-year-old man was fatally shot early October 31 in the 600 block of West Grand Avenue. Officers found him in a traffic lane, and he died at the scene despite lifesaving efforts. Police reported no arrests.",
-      "caseNumber": "",
+      "method": "unknown",
+      "circumstancesSummary": "A 42-year-old man died early October 31 in the 600 block of West Grand Avenue. Police reported no arrests. News described a shooting; the preliminary police log describes blunt force and a vehicle, leaving the method unresolved.",
+      "caseNumber": "26-046360",
       "arrestMade": "no",
       "arrestDate": "",
       "arrestSourceId": "OAK-2026-S0320",
@@ -1865,10 +1865,10 @@
       "time": "04:30",
       "location": "600 block of West Grand Avenue",
       "neighborhood": "West Oakland",
-      "method": "shooting",
-      "circumstancesSummary": "A 42-year-old man was fatally shot early October 31 in the 600 block of West Grand Avenue. Officers found him in a traffic lane, and he died at the scene despite lifesaving efforts. Police reported no arrests.",
+      "method": "unknown",
+      "circumstancesSummary": "A 42-year-old man died early October 31 in the 600 block of West Grand Avenue. Police reported no arrests. News described a shooting; the preliminary police log describes blunt force and a vehicle, leaving the method unresolved.",
       "victimCount": "1",
-      "caseNumber": "",
+      "caseNumber": "26-046360",
       "confidence": "high"
     },
     {
@@ -2237,6 +2237,17 @@
       "unit": "unknown",
       "trackerVictimCount": 37,
       "discrepancy": "Reported 43 homicide investigations versus 37 tracked in-scope victims; units/categories not directly comparable."
+    },
+    {
+      "sourceDate": "2026-11-15",
+      "publisher": "The People's Data Oakland",
+      "title": "OPD-attributed dashboard through November 15",
+      "url": "https://thepeoplesdataoakland.com/oakland-crime-statistics-dashboard/",
+      "periodEnd": "2026-11-15",
+      "reportedTotal": 45,
+      "unit": "incidents",
+      "trackerVictimCount": 39,
+      "discrepancy": "45 combined incident categories versus 39 in-scope victims; differing units, scope and classifications."
     }
   ],
   "updateLog": [
