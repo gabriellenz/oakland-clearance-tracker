@@ -118,12 +118,12 @@ if [[ -n "$SUPERPROJECT_DIR" ]]; then
 fi
 
 public_data_changed=0
-if git diff --quiet -- data/oakland-2026.json; then
-  echo "No public data changes to publish."
+if git diff --quiet -- data/oakland-2026.json && git diff --cached --quiet; then
+  echo "No public changes to publish."
 else
   public_data_changed=1
   git add data/oakland-2026.json
-  git commit -m "Update Oakland tracker public data"
+  git commit -m "Update Oakland tracker public site"
   git push
   check_github_pages_deploy "$(git rev-parse HEAD)"
 fi
